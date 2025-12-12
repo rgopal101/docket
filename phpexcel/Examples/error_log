@@ -1,0 +1,196 @@
+[13-Jul-2024 10:57:54 Europe/London] PHP Deprecated:  Return type of PHPExcel_WorksheetIterator::current() should either be compatible with Iterator::current(): mixed, or the #[\ReturnTypeWillChange] attribute should be used to temporarily suppress the notice in /home3/tracking/public_html/phpexcel/Classes/PHPExcel/WorksheetIterator.php on line 76
+[13-Jul-2024 10:57:54 Europe/London] PHP Deprecated:  Return type of PHPExcel_WorksheetIterator::next() should either be compatible with Iterator::next(): void, or the #[\ReturnTypeWillChange] attribute should be used to temporarily suppress the notice in /home3/tracking/public_html/phpexcel/Classes/PHPExcel/WorksheetIterator.php on line 94
+[13-Jul-2024 10:57:54 Europe/London] PHP Deprecated:  Return type of PHPExcel_WorksheetIterator::key() should either be compatible with Iterator::key(): mixed, or the #[\ReturnTypeWillChange] attribute should be used to temporarily suppress the notice in /home3/tracking/public_html/phpexcel/Classes/PHPExcel/WorksheetIterator.php on line 86
+[13-Jul-2024 10:57:54 Europe/London] PHP Deprecated:  Return type of PHPExcel_WorksheetIterator::valid() should either be compatible with Iterator::valid(): bool, or the #[\ReturnTypeWillChange] attribute should be used to temporarily suppress the notice in /home3/tracking/public_html/phpexcel/Classes/PHPExcel/WorksheetIterator.php on line 104
+[13-Jul-2024 10:57:54 Europe/London] PHP Deprecated:  Return type of PHPExcel_WorksheetIterator::rewind() should either be compatible with Iterator::rewind(): void, or the #[\ReturnTypeWillChange] attribute should be used to temporarily suppress the notice in /home3/tracking/public_html/phpexcel/Classes/PHPExcel/WorksheetIterator.php on line 66
+[13-Jul-2024 10:57:54 Europe/London] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home3/tracking/public_html/phpexcel/Classes/PHPExcel/WorksheetIterator.php:28) in /home3/tracking/public_html/phpexcel/Examples/01simple-download-xlsx.php on line 75
+[13-Jul-2024 10:57:54 Europe/London] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home3/tracking/public_html/phpexcel/Classes/PHPExcel/WorksheetIterator.php:28) in /home3/tracking/public_html/phpexcel/Examples/01simple-download-xlsx.php on line 76
+[13-Jul-2024 10:57:54 Europe/London] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home3/tracking/public_html/phpexcel/Classes/PHPExcel/WorksheetIterator.php:28) in /home3/tracking/public_html/phpexcel/Examples/01simple-download-xlsx.php on line 77
+[13-Jul-2024 10:57:54 Europe/London] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home3/tracking/public_html/phpexcel/Classes/PHPExcel/WorksheetIterator.php:28) in /home3/tracking/public_html/phpexcel/Examples/01simple-download-xlsx.php on line 79
+[13-Jul-2024 10:57:54 Europe/London] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home3/tracking/public_html/phpexcel/Classes/PHPExcel/WorksheetIterator.php:28) in /home3/tracking/public_html/phpexcel/Examples/01simple-download-xlsx.php on line 82
+[13-Jul-2024 10:57:54 Europe/London] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home3/tracking/public_html/phpexcel/Classes/PHPExcel/WorksheetIterator.php:28) in /home3/tracking/public_html/phpexcel/Examples/01simple-download-xlsx.php on line 83
+[13-Jul-2024 10:57:54 Europe/London] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home3/tracking/public_html/phpexcel/Classes/PHPExcel/WorksheetIterator.php:28) in /home3/tracking/public_html/phpexcel/Examples/01simple-download-xlsx.php on line 84
+[13-Jul-2024 10:57:54 Europe/London] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home3/tracking/public_html/phpexcel/Classes/PHPExcel/WorksheetIterator.php:28) in /home3/tracking/public_html/phpexcel/Examples/01simple-download-xlsx.php on line 85
+[13-Jul-2024 10:59:11 Europe/London] PHP Deprecated:  Return type of PHPExcel_WorksheetIterator::current() should either be compatible with Iterator::current(): mixed, or the #[\ReturnTypeWillChange] attribute should be used to temporarily suppress the notice in /home3/tracking/public_html/phpexcel/Classes/PHPExcel/WorksheetIterator.php on line 76
+[13-Jul-2024 10:59:11 Europe/London] PHP Deprecated:  Return type of PHPExcel_WorksheetIterator::next() should either be compatible with Iterator::next(): void, or the #[\ReturnTypeWillChange] attribute should be used to temporarily suppress the notice in /home3/tracking/public_html/phpexcel/Classes/PHPExcel/WorksheetIterator.php on line 94
+[13-Jul-2024 10:59:11 Europe/London] PHP Deprecated:  Return type of PHPExcel_WorksheetIterator::key() should either be compatible with Iterator::key(): mixed, or the #[\ReturnTypeWillChange] attribute should be used to temporarily suppress the notice in /home3/tracking/public_html/phpexcel/Classes/PHPExcel/WorksheetIterator.php on line 86
+[13-Jul-2024 10:59:11 Europe/London] PHP Deprecated:  Return type of PHPExcel_WorksheetIterator::valid() should either be compatible with Iterator::valid(): bool, or the #[\ReturnTypeWillChange] attribute should be used to temporarily suppress the notice in /home3/tracking/public_html/phpexcel/Classes/PHPExcel/WorksheetIterator.php on line 104
+[13-Jul-2024 10:59:11 Europe/London] PHP Deprecated:  Return type of PHPExcel_WorksheetIterator::rewind() should either be compatible with Iterator::rewind(): void, or the #[\ReturnTypeWillChange] attribute should be used to temporarily suppress the notice in /home3/tracking/public_html/phpexcel/Classes/PHPExcel/WorksheetIterator.php on line 66
+[13-Jul-2024 10:59:11 Europe/London] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home3/tracking/public_html/phpexcel/Classes/PHPExcel/WorksheetIterator.php:28) in /home3/tracking/public_html/phpexcel/Examples/01simple-download-xlsx.php on line 75
+[13-Jul-2024 10:59:11 Europe/London] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home3/tracking/public_html/phpexcel/Classes/PHPExcel/WorksheetIterator.php:28) in /home3/tracking/public_html/phpexcel/Examples/01simple-download-xlsx.php on line 76
+[13-Jul-2024 10:59:11 Europe/London] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home3/tracking/public_html/phpexcel/Classes/PHPExcel/WorksheetIterator.php:28) in /home3/tracking/public_html/phpexcel/Examples/01simple-download-xlsx.php on line 77
+[13-Jul-2024 10:59:11 Europe/London] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home3/tracking/public_html/phpexcel/Classes/PHPExcel/WorksheetIterator.php:28) in /home3/tracking/public_html/phpexcel/Examples/01simple-download-xlsx.php on line 79
+[13-Jul-2024 10:59:11 Europe/London] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home3/tracking/public_html/phpexcel/Classes/PHPExcel/WorksheetIterator.php:28) in /home3/tracking/public_html/phpexcel/Examples/01simple-download-xlsx.php on line 82
+[13-Jul-2024 10:59:11 Europe/London] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home3/tracking/public_html/phpexcel/Classes/PHPExcel/WorksheetIterator.php:28) in /home3/tracking/public_html/phpexcel/Examples/01simple-download-xlsx.php on line 83
+[13-Jul-2024 10:59:11 Europe/London] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home3/tracking/public_html/phpexcel/Classes/PHPExcel/WorksheetIterator.php:28) in /home3/tracking/public_html/phpexcel/Examples/01simple-download-xlsx.php on line 84
+[13-Jul-2024 10:59:11 Europe/London] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home3/tracking/public_html/phpexcel/Classes/PHPExcel/WorksheetIterator.php:28) in /home3/tracking/public_html/phpexcel/Examples/01simple-download-xlsx.php on line 85
+[13-Jul-2024 11:00:03 Europe/London] PHP Deprecated:  Return type of PHPExcel_WorksheetIterator::current() should either be compatible with Iterator::current(): mixed, or the #[\ReturnTypeWillChange] attribute should be used to temporarily suppress the notice in /home3/tracking/public_html/phpexcel/Classes/PHPExcel/WorksheetIterator.php on line 76
+[13-Jul-2024 11:00:03 Europe/London] PHP Deprecated:  Return type of PHPExcel_WorksheetIterator::next() should either be compatible with Iterator::next(): void, or the #[\ReturnTypeWillChange] attribute should be used to temporarily suppress the notice in /home3/tracking/public_html/phpexcel/Classes/PHPExcel/WorksheetIterator.php on line 94
+[13-Jul-2024 11:00:03 Europe/London] PHP Deprecated:  Return type of PHPExcel_WorksheetIterator::key() should either be compatible with Iterator::key(): mixed, or the #[\ReturnTypeWillChange] attribute should be used to temporarily suppress the notice in /home3/tracking/public_html/phpexcel/Classes/PHPExcel/WorksheetIterator.php on line 86
+[13-Jul-2024 11:00:03 Europe/London] PHP Deprecated:  Return type of PHPExcel_WorksheetIterator::valid() should either be compatible with Iterator::valid(): bool, or the #[\ReturnTypeWillChange] attribute should be used to temporarily suppress the notice in /home3/tracking/public_html/phpexcel/Classes/PHPExcel/WorksheetIterator.php on line 104
+[13-Jul-2024 11:00:03 Europe/London] PHP Deprecated:  Return type of PHPExcel_WorksheetIterator::rewind() should either be compatible with Iterator::rewind(): void, or the #[\ReturnTypeWillChange] attribute should be used to temporarily suppress the notice in /home3/tracking/public_html/phpexcel/Classes/PHPExcel/WorksheetIterator.php on line 66
+[13-Jul-2024 11:00:03 Europe/London] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home3/tracking/public_html/phpexcel/Classes/PHPExcel/WorksheetIterator.php:28) in /home3/tracking/public_html/phpexcel/Examples/01simple-download-xlsx.php on line 75
+[13-Jul-2024 11:00:03 Europe/London] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home3/tracking/public_html/phpexcel/Classes/PHPExcel/WorksheetIterator.php:28) in /home3/tracking/public_html/phpexcel/Examples/01simple-download-xlsx.php on line 76
+[13-Jul-2024 11:00:03 Europe/London] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home3/tracking/public_html/phpexcel/Classes/PHPExcel/WorksheetIterator.php:28) in /home3/tracking/public_html/phpexcel/Examples/01simple-download-xlsx.php on line 77
+[13-Jul-2024 11:00:03 Europe/London] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home3/tracking/public_html/phpexcel/Classes/PHPExcel/WorksheetIterator.php:28) in /home3/tracking/public_html/phpexcel/Examples/01simple-download-xlsx.php on line 79
+[13-Jul-2024 11:00:03 Europe/London] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home3/tracking/public_html/phpexcel/Classes/PHPExcel/WorksheetIterator.php:28) in /home3/tracking/public_html/phpexcel/Examples/01simple-download-xlsx.php on line 82
+[13-Jul-2024 11:00:03 Europe/London] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home3/tracking/public_html/phpexcel/Classes/PHPExcel/WorksheetIterator.php:28) in /home3/tracking/public_html/phpexcel/Examples/01simple-download-xlsx.php on line 83
+[13-Jul-2024 11:00:03 Europe/London] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home3/tracking/public_html/phpexcel/Classes/PHPExcel/WorksheetIterator.php:28) in /home3/tracking/public_html/phpexcel/Examples/01simple-download-xlsx.php on line 84
+[13-Jul-2024 11:00:03 Europe/London] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home3/tracking/public_html/phpexcel/Classes/PHPExcel/WorksheetIterator.php:28) in /home3/tracking/public_html/phpexcel/Examples/01simple-download-xlsx.php on line 85
+[13-Jul-2024 11:02:17 Europe/London] PHP Fatal error:  Uncaught PHPExcel_Exception: Invalid cell coordinate HELLO in /home3/tracking/public_html/phpexcel/Classes/PHPExcel/Cell.php:594
+Stack trace:
+#0 /home3/tracking/public_html/phpexcel/Classes/PHPExcel/Worksheet.php(1218): PHPExcel_Cell::coordinateFromString('HELLO')
+#1 /home3/tracking/public_html/phpexcel/Classes/PHPExcel/Worksheet.php(1178): PHPExcel_Worksheet->createNewCell('HELLO')
+#2 /home3/tracking/public_html/phpexcel/Classes/PHPExcel/Worksheet.php(1085): PHPExcel_Worksheet->getCell('HELLO')
+#3 /home3/tracking/public_html/phpexcel/Examples/01simple-download-xlsx.php(56): PHPExcel_Worksheet->setCellValue('Hello')
+#4 {main}
+  thrown in /home3/tracking/public_html/phpexcel/Classes/PHPExcel/Cell.php on line 594
+[13-Jul-2024 11:02:19 Europe/London] PHP Fatal error:  Uncaught PHPExcel_Exception: Invalid cell coordinate HELLO in /home3/tracking/public_html/phpexcel/Classes/PHPExcel/Cell.php:594
+Stack trace:
+#0 /home3/tracking/public_html/phpexcel/Classes/PHPExcel/Worksheet.php(1218): PHPExcel_Cell::coordinateFromString('HELLO')
+#1 /home3/tracking/public_html/phpexcel/Classes/PHPExcel/Worksheet.php(1178): PHPExcel_Worksheet->createNewCell('HELLO')
+#2 /home3/tracking/public_html/phpexcel/Classes/PHPExcel/Worksheet.php(1085): PHPExcel_Worksheet->getCell('HELLO')
+#3 /home3/tracking/public_html/phpexcel/Examples/01simple-download-xlsx.php(56): PHPExcel_Worksheet->setCellValue('Hello')
+#4 {main}
+  thrown in /home3/tracking/public_html/phpexcel/Classes/PHPExcel/Cell.php on line 594
+[13-Jul-2024 11:07:47 Europe/London] PHP Fatal error:  Uncaught Error: Call to undefined method PHPExcel_DocumentProperties::setARGB() in /home3/tracking/public_html/phpexcel/Examples/01simple-download-xlsx.php:51
+Stack trace:
+#0 {main}
+  thrown in /home3/tracking/public_html/phpexcel/Examples/01simple-download-xlsx.php on line 51
+[13-Jul-2024 11:07:48 Europe/London] PHP Fatal error:  Uncaught Error: Call to undefined method PHPExcel_DocumentProperties::setARGB() in /home3/tracking/public_html/phpexcel/Examples/01simple-download-xlsx.php:51
+Stack trace:
+#0 {main}
+  thrown in /home3/tracking/public_html/phpexcel/Examples/01simple-download-xlsx.php on line 51
+[13-Jul-2024 11:08:02 Europe/London] PHP Warning:  Undefined property: PHPExcel_DocumentProperties::$getTabColor in /home3/tracking/public_html/phpexcel/Examples/01simple-download-xlsx.php on line 51
+[13-Jul-2024 11:08:02 Europe/London] PHP Fatal error:  Uncaught Error: Call to a member function setARGB() on null in /home3/tracking/public_html/phpexcel/Examples/01simple-download-xlsx.php:51
+Stack trace:
+#0 {main}
+  thrown in /home3/tracking/public_html/phpexcel/Examples/01simple-download-xlsx.php on line 51
+[13-Jul-2024 11:08:03 Europe/London] PHP Warning:  Undefined property: PHPExcel_DocumentProperties::$getTabColor in /home3/tracking/public_html/phpexcel/Examples/01simple-download-xlsx.php on line 51
+[13-Jul-2024 11:08:03 Europe/London] PHP Fatal error:  Uncaught Error: Call to a member function setARGB() on null in /home3/tracking/public_html/phpexcel/Examples/01simple-download-xlsx.php:51
+Stack trace:
+#0 {main}
+  thrown in /home3/tracking/public_html/phpexcel/Examples/01simple-download-xlsx.php on line 51
+[13-Jul-2024 11:10:45 Europe/London] PHP Fatal error:  Uncaught Error: Call to undefined method PHPExcel::getStyle() in /home3/tracking/public_html/phpexcel/Examples/01simple-download-xlsx.php:56
+Stack trace:
+#0 {main}
+  thrown in /home3/tracking/public_html/phpexcel/Examples/01simple-download-xlsx.php on line 56
+[13-Jul-2024 11:10:47 Europe/London] PHP Fatal error:  Uncaught Error: Call to undefined method PHPExcel::getStyle() in /home3/tracking/public_html/phpexcel/Examples/01simple-download-xlsx.php:56
+Stack trace:
+#0 {main}
+  thrown in /home3/tracking/public_html/phpexcel/Examples/01simple-download-xlsx.php on line 56
+[13-Jul-2024 11:15:17 Europe/London] PHP Fatal error:  Uncaught Error: Call to undefined method PHPExcel::getStyle() in /home3/tracking/public_html/phpexcel/Examples/01simple-download-xlsx.php:56
+Stack trace:
+#0 {main}
+  thrown in /home3/tracking/public_html/phpexcel/Examples/01simple-download-xlsx.php on line 56
+[13-Jul-2024 11:34:00 Europe/London] PHP Fatal error:  Uncaught PHPExcel_Exception: Invalid cell coordinate  E3 in /home3/tracking/public_html/phpexcel/Classes/PHPExcel/Cell.php:594
+Stack trace:
+#0 /home3/tracking/public_html/phpexcel/Classes/PHPExcel/Style.php(228): PHPExcel_Cell::coordinateFromString(' E3')
+#1 /home3/tracking/public_html/phpexcel/Examples/01simple-download-xlsx.php(59): PHPExcel_Style->applyFromArray(Array)
+#2 {main}
+  thrown in /home3/tracking/public_html/phpexcel/Classes/PHPExcel/Cell.php on line 594
+[13-Jul-2024 11:34:02 Europe/London] PHP Fatal error:  Uncaught PHPExcel_Exception: Invalid cell coordinate  E3 in /home3/tracking/public_html/phpexcel/Classes/PHPExcel/Cell.php:594
+Stack trace:
+#0 /home3/tracking/public_html/phpexcel/Classes/PHPExcel/Style.php(228): PHPExcel_Cell::coordinateFromString(' E3')
+#1 /home3/tracking/public_html/phpexcel/Examples/01simple-download-xlsx.php(59): PHPExcel_Style->applyFromArray(Array)
+#2 {main}
+  thrown in /home3/tracking/public_html/phpexcel/Classes/PHPExcel/Cell.php on line 594
+[13-Jul-2024 11:34:04 Europe/London] PHP Fatal error:  Uncaught PHPExcel_Exception: Invalid cell coordinate  E3 in /home3/tracking/public_html/phpexcel/Classes/PHPExcel/Cell.php:594
+Stack trace:
+#0 /home3/tracking/public_html/phpexcel/Classes/PHPExcel/Style.php(228): PHPExcel_Cell::coordinateFromString(' E3')
+#1 /home3/tracking/public_html/phpexcel/Examples/01simple-download-xlsx.php(59): PHPExcel_Style->applyFromArray(Array)
+#2 {main}
+  thrown in /home3/tracking/public_html/phpexcel/Classes/PHPExcel/Cell.php on line 594
+[13-Jul-2024 11:35:10 Europe/London] PHP Fatal error:  Uncaught PHPExcel_Exception: Invalid cell coordinate  E1 in /home3/tracking/public_html/phpexcel/Classes/PHPExcel/Cell.php:594
+Stack trace:
+#0 /home3/tracking/public_html/phpexcel/Classes/PHPExcel/Style.php(228): PHPExcel_Cell::coordinateFromString(' E1')
+#1 /home3/tracking/public_html/phpexcel/Classes/PHPExcel/Style/Fill.php(205): PHPExcel_Style->applyFromArray(Array)
+#2 /home3/tracking/public_html/phpexcel/Examples/01simple-download-xlsx.php(56): PHPExcel_Style_Fill->setFillType('solid')
+#3 {main}
+  thrown in /home3/tracking/public_html/phpexcel/Classes/PHPExcel/Cell.php on line 594
+[13-Jul-2024 11:35:12 Europe/London] PHP Fatal error:  Uncaught PHPExcel_Exception: Invalid cell coordinate  E1 in /home3/tracking/public_html/phpexcel/Classes/PHPExcel/Cell.php:594
+Stack trace:
+#0 /home3/tracking/public_html/phpexcel/Classes/PHPExcel/Style.php(228): PHPExcel_Cell::coordinateFromString(' E1')
+#1 /home3/tracking/public_html/phpexcel/Classes/PHPExcel/Style/Fill.php(205): PHPExcel_Style->applyFromArray(Array)
+#2 /home3/tracking/public_html/phpexcel/Examples/01simple-download-xlsx.php(56): PHPExcel_Style_Fill->setFillType('solid')
+#3 {main}
+  thrown in /home3/tracking/public_html/phpexcel/Classes/PHPExcel/Cell.php on line 594
+[13-Jul-2024 11:35:31 Europe/London] PHP Fatal error:  Uncaught PHPExcel_Exception: Invalid cell coordinate  A1 in /home3/tracking/public_html/phpexcel/Classes/PHPExcel/Cell.php:594
+Stack trace:
+#0 /home3/tracking/public_html/phpexcel/Classes/PHPExcel/Style.php(228): PHPExcel_Cell::coordinateFromString(' A1')
+#1 /home3/tracking/public_html/phpexcel/Classes/PHPExcel/Style/Fill.php(205): PHPExcel_Style->applyFromArray(Array)
+#2 /home3/tracking/public_html/phpexcel/Examples/01simple-download-xlsx.php(56): PHPExcel_Style_Fill->setFillType('solid')
+#3 {main}
+  thrown in /home3/tracking/public_html/phpexcel/Classes/PHPExcel/Cell.php on line 594
+[13-Jul-2024 11:35:32 Europe/London] PHP Fatal error:  Uncaught PHPExcel_Exception: Invalid cell coordinate  A1 in /home3/tracking/public_html/phpexcel/Classes/PHPExcel/Cell.php:594
+Stack trace:
+#0 /home3/tracking/public_html/phpexcel/Classes/PHPExcel/Style.php(228): PHPExcel_Cell::coordinateFromString(' A1')
+#1 /home3/tracking/public_html/phpexcel/Classes/PHPExcel/Style/Fill.php(205): PHPExcel_Style->applyFromArray(Array)
+#2 /home3/tracking/public_html/phpexcel/Examples/01simple-download-xlsx.php(56): PHPExcel_Style_Fill->setFillType('solid')
+#3 {main}
+  thrown in /home3/tracking/public_html/phpexcel/Classes/PHPExcel/Cell.php on line 594
+[13-Jul-2024 11:35:47 Europe/London] PHP Fatal error:  Uncaught PHPExcel_Exception: Invalid cell coordinate  A1 in /home3/tracking/public_html/phpexcel/Classes/PHPExcel/Cell.php:594
+Stack trace:
+#0 /home3/tracking/public_html/phpexcel/Classes/PHPExcel/Style.php(228): PHPExcel_Cell::coordinateFromString(' A1')
+#1 /home3/tracking/public_html/phpexcel/Classes/PHPExcel/Style/Fill.php(205): PHPExcel_Style->applyFromArray(Array)
+#2 /home3/tracking/public_html/phpexcel/Examples/01simple-download-xlsx.php(62): PHPExcel_Style_Fill->setFillType('solid')
+#3 {main}
+  thrown in /home3/tracking/public_html/phpexcel/Classes/PHPExcel/Cell.php on line 594
+[13-Jul-2024 11:35:49 Europe/London] PHP Fatal error:  Uncaught PHPExcel_Exception: Invalid cell coordinate  A1 in /home3/tracking/public_html/phpexcel/Classes/PHPExcel/Cell.php:594
+Stack trace:
+#0 /home3/tracking/public_html/phpexcel/Classes/PHPExcel/Style.php(228): PHPExcel_Cell::coordinateFromString(' A1')
+#1 /home3/tracking/public_html/phpexcel/Classes/PHPExcel/Style/Fill.php(205): PHPExcel_Style->applyFromArray(Array)
+#2 /home3/tracking/public_html/phpexcel/Examples/01simple-download-xlsx.php(62): PHPExcel_Style_Fill->setFillType('solid')
+#3 {main}
+  thrown in /home3/tracking/public_html/phpexcel/Classes/PHPExcel/Cell.php on line 594
+[13-Jul-2024 11:36:12 Europe/London] PHP Fatal error:  Uncaught PHPExcel_Exception: Invalid cell coordinate  A2 in /home3/tracking/public_html/phpexcel/Classes/PHPExcel/Cell.php:594
+Stack trace:
+#0 /home3/tracking/public_html/phpexcel/Classes/PHPExcel/Style.php(228): PHPExcel_Cell::coordinateFromString(' A2')
+#1 /home3/tracking/public_html/phpexcel/Classes/PHPExcel/Style/Fill.php(205): PHPExcel_Style->applyFromArray(Array)
+#2 /home3/tracking/public_html/phpexcel/Examples/01simple-download-xlsx.php(62): PHPExcel_Style_Fill->setFillType('solid')
+#3 {main}
+  thrown in /home3/tracking/public_html/phpexcel/Classes/PHPExcel/Cell.php on line 594
+[13-Jul-2024 11:36:13 Europe/London] PHP Fatal error:  Uncaught PHPExcel_Exception: Invalid cell coordinate  A2 in /home3/tracking/public_html/phpexcel/Classes/PHPExcel/Cell.php:594
+Stack trace:
+#0 /home3/tracking/public_html/phpexcel/Classes/PHPExcel/Style.php(228): PHPExcel_Cell::coordinateFromString(' A2')
+#1 /home3/tracking/public_html/phpexcel/Classes/PHPExcel/Style/Fill.php(205): PHPExcel_Style->applyFromArray(Array)
+#2 /home3/tracking/public_html/phpexcel/Examples/01simple-download-xlsx.php(62): PHPExcel_Style_Fill->setFillType('solid')
+#3 {main}
+  thrown in /home3/tracking/public_html/phpexcel/Classes/PHPExcel/Cell.php on line 594
+[13-Jul-2024 12:19:19 Europe/London] PHP Fatal error:  Uncaught PHPExcel_Exception: Invalid cell coordinate  A5 in /home3/tracking/public_html/phpexcel/Classes/PHPExcel/Cell.php:594
+Stack trace:
+#0 /home3/tracking/public_html/phpexcel/Classes/PHPExcel/Style.php(228): PHPExcel_Cell::coordinateFromString(' A5')
+#1 /home3/tracking/public_html/phpexcel/Examples/01simple-download-xlsx.php(48): PHPExcel_Style->applyFromArray(Array)
+#2 {main}
+  thrown in /home3/tracking/public_html/phpexcel/Classes/PHPExcel/Cell.php on line 594
+[13-Jul-2024 12:19:21 Europe/London] PHP Fatal error:  Uncaught PHPExcel_Exception: Invalid cell coordinate  A5 in /home3/tracking/public_html/phpexcel/Classes/PHPExcel/Cell.php:594
+Stack trace:
+#0 /home3/tracking/public_html/phpexcel/Classes/PHPExcel/Style.php(228): PHPExcel_Cell::coordinateFromString(' A5')
+#1 /home3/tracking/public_html/phpexcel/Examples/01simple-download-xlsx.php(48): PHPExcel_Style->applyFromArray(Array)
+#2 {main}
+  thrown in /home3/tracking/public_html/phpexcel/Classes/PHPExcel/Cell.php on line 594
+[13-Jul-2024 12:19:36 Europe/London] PHP Fatal error:  Uncaught PHPExcel_Exception: Invalid cell coordinate  A1 in /home3/tracking/public_html/phpexcel/Classes/PHPExcel/Cell.php:594
+Stack trace:
+#0 /home3/tracking/public_html/phpexcel/Classes/PHPExcel/Style.php(228): PHPExcel_Cell::coordinateFromString(' A1')
+#1 /home3/tracking/public_html/phpexcel/Examples/01simple-download-xlsx.php(48): PHPExcel_Style->applyFromArray(Array)
+#2 {main}
+  thrown in /home3/tracking/public_html/phpexcel/Classes/PHPExcel/Cell.php on line 594
+[13-Jul-2024 12:19:38 Europe/London] PHP Fatal error:  Uncaught PHPExcel_Exception: Invalid cell coordinate  A1 in /home3/tracking/public_html/phpexcel/Classes/PHPExcel/Cell.php:594
+Stack trace:
+#0 /home3/tracking/public_html/phpexcel/Classes/PHPExcel/Style.php(228): PHPExcel_Cell::coordinateFromString(' A1')
+#1 /home3/tracking/public_html/phpexcel/Examples/01simple-download-xlsx.php(48): PHPExcel_Style->applyFromArray(Array)
+#2 {main}
+  thrown in /home3/tracking/public_html/phpexcel/Classes/PHPExcel/Cell.php on line 594
+[13-Jul-2024 12:19:39 Europe/London] PHP Fatal error:  Uncaught PHPExcel_Exception: Invalid cell coordinate  A1 in /home3/tracking/public_html/phpexcel/Classes/PHPExcel/Cell.php:594
+Stack trace:
+#0 /home3/tracking/public_html/phpexcel/Classes/PHPExcel/Style.php(228): PHPExcel_Cell::coordinateFromString(' A1')
+#1 /home3/tracking/public_html/phpexcel/Examples/01simple-download-xlsx.php(48): PHPExcel_Style->applyFromArray(Array)
+#2 {main}
+  thrown in /home3/tracking/public_html/phpexcel/Classes/PHPExcel/Cell.php on line 594
+[13-Jul-2024 05:25:08 America/Boise] PHP Parse error:  syntax error, unexpected single-quoted string "type", expecting "(" in /home3/tracking/public_html/phpexcel/Examples/01simple-download-xlsx.php on line 45
+[13-Jul-2024 05:25:28 America/Boise] PHP Parse error:  syntax error, unexpected identifier "objPHPExcel", expecting variable or "{" or "$" in /home3/tracking/public_html/phpexcel/Examples/01simple-download-xlsx.php on line 47
+[13-Jul-2024 05:25:43 America/Boise] PHP Parse error:  Unmatched ')' in /home3/tracking/public_html/phpexcel/Examples/01simple-download-xlsx.php on line 45
+[13-Jul-2024 05:26:09 America/Boise] PHP Parse error:  syntax error, unexpected single-quoted string "type", expecting "(" in /home3/tracking/public_html/phpexcel/Examples/01simple-download-xlsx.php on line 45
+[13-Jul-2024 05:26:10 America/Boise] PHP Parse error:  syntax error, unexpected single-quoted string "type", expecting "(" in /home3/tracking/public_html/phpexcel/Examples/01simple-download-xlsx.php on line 45
+[13-Jul-2024 05:26:55 America/Boise] PHP Parse error:  syntax error, unexpected identifier "objPHPExcel", expecting variable or "{" or "$" in /home3/tracking/public_html/phpexcel/Examples/01simple-download-xlsx.php on line 47
+[13-Jul-2024 05:26:56 America/Boise] PHP Parse error:  syntax error, unexpected identifier "objPHPExcel", expecting variable or "{" or "$" in /home3/tracking/public_html/phpexcel/Examples/01simple-download-xlsx.php on line 47
